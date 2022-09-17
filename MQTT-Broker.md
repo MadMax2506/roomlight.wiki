@@ -56,7 +56,7 @@ Die Topics des MQTT-Brokers werden im groben durch `conf` und `status` unterschi
         </tr>
         <tr>
           <td rowspan="2"><code>animation-typ: <i>value</i></code></td>
-          <td></td>
+          <td>Animationsart</td>
         </tr>
         <tr>
           <td>
