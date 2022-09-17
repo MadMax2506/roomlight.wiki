@@ -1,0 +1,62 @@
+### ESP32 einbinden
+1. Arduino IDE  öffnen
+1. Voreinstellungen öffnen: Datei > Voreinstellungen
+1. folgende Links zu Zusätzliche Boardverwalter URLs hinzufügen
+    * https://dl.espressif.com/dl/package_esp32_index.json
+    * https://arduino.esp8266.com/stable/package_esp8266com_index.json
+1. Voreinstellungen schließen<
+1. Boardverwalter  öffnen: Werkzeuge > Board > Boardverwalter
+1. Boards von **esp8266 (by ESP8266 Community)** installieren -> **zu suchen: "esp8266"**
+1. Boardverwalter schließen
+1. Board auswählen: Werkzeuge > Board > **LOLIN (Wemos) D1 R2 & mini**
+
+### Bibliotheken einbinden
+1. Arduino IDE  öffnen
+1. Bibliothekverwalter öffnen: Werkzeuge > Bibliothek verwalten
+1. folgende Bibliotheken installieren:
+    * ArduinoOTA (by Arduino, Juraj Andrassy) -> **zu suchen: "ota"**
+	  * Adafruit NeoPixel (by Adafruit ) -> **zu suchen: "neo pixel"**
+	  * PubSublient (by Nick O'Leary) -> **zu suchen: "pubsub client"**
+
+### Refresh over the air
+1. Arduino IDE öffnen
+1. Netzwerkschnittstelle auswählen: Werkzeuge > Port > _Mac-Adresse_
+1. Code hochladen
+
+### Verkabelung
+
+<table>
+  <tr>
+    <td>rot</td>
+      <td>5V Spannung</td>
+  </tr>
+  <tr>
+    <td>gelb</td>
+    <td>Erde</td>
+  </tr>
+  <tr>
+    <td rowspan="2">weiß</td>
+    <td>Daten</td>
+  </tr>
+  <tr>
+    <td>
+      <table>
+        <tr>
+          <td>Wandseite vorne</td>
+          <td>60x LEDs</td>
+          <td>2 Knoten im Kabel</td>
+        </tr>
+        <tr>
+          <td>Wandseite hinten</td>
+          <td>60x LEDs</td>
+          <td>1 Knoten im Kabel</td>
+        </tr>
+        <tr>
+          <td>seitliche Beleuchtung</td>
+          <td>50x LEDs</td>
+          <td></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
