@@ -1,3 +1,9 @@
+### Allgemein
+* Gerätename: `roomlight`
+* benötigt wird:
+    * MQTT-Server
+    * WLAN
+
 ### ESP32 einbinden
 1. Arduino IDE  öffnen
 1. Voreinstellungen öffnen: Datei > Voreinstellungen
