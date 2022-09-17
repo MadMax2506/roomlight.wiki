@@ -29,6 +29,25 @@
 1. Netzwerkschnittstelle auswählen: Werkzeuge > Port > _Mac-Adresse_
 1. Code hochladen
 
+### Secrets
+
+Folgende Vorlage muss ausgefüllt und unter `./Roomlight/Secrets.h` eingefügt werden:
+
+```cpp
+#ifndef _SECRETS_H_
+#define _SECRETS_H_
+
+#define WLAN_SSID "<SSID>"
+#define WLAN_PASSWORD "<PASSWORD>"
+
+#define OTA_PASSWORD "<PASSWORD>"
+
+#define MQTT_SERVER_IP_ADDRESS new byte[4]{<SEGMENT_1>, <SEGMENT_2>, <SEGMENT_3>, <SEGMENT_4>}
+#define MQTT_SERVER_PORT PORT
+
+#endif //_SECRETS_H_
+```
+
 ### Verkabelung
 
 <table>
