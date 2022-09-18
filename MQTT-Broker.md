@@ -152,7 +152,7 @@ Die Topics des MQTT-Brokers werden im groben durch `conf` und `status` unterschi
     <td>
 <pre>
 <code>{
-  status: "active" | "idle",
+  status: boolean,
   color: {
     red: number,
     green: number,
