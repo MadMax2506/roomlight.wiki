@@ -81,6 +81,10 @@ Die Topics des MQTT-Brokers werden im groben durch `conf` und `status` unterschi
           <td>Zeit für die Animation pro LED</td>
         </tr>
         <tr>
+          <td><code>brightness: <i>value</i></code></td>
+          <td>Helligkeit regeln</td>
+        </tr>
+        <tr>
           <td><code>restart-animation</code></td>
           <td>Neustart der Animation</td>
         </tr>
