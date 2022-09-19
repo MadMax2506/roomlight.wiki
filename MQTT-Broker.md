@@ -163,6 +163,7 @@ Die Topics des MQTT-Brokers werden im groben durch `conf` und `status` unterschi
     blue: number
   },
   orientation: 'l' | 'c' | 'r',
+  brightness: number,
   animationTyp: "fade" | "rainbow" | "toColor",
   animationTime: number
 }</code>
